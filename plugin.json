@@ -1,0 +1,11 @@
+{
+  "name": "skill-factory",
+  "displayName": "Skill Factory",
+  "version": "1.0.0",
+  "description": "End-to-end 6-stage SOP and packaging toolkit for researching, designing, building, benchmarking, commercial-compliance auditing, and packaging shareable Antigravity Skills and Plugins.",
+  "suggestedPrompts": [
+    "按 6 阶段 SOP 调研并设计一个新的可商用 Skill",
+    "对已开发的 Skill 执行商用协议自检并打包为可分享压缩包",
+    "输出本 Skill 与竞品的管理层决策对比报告及项目复盘"
+  ]
+}
